@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./My3x3.png" alt="My3x3 logo" width="160">
+<img src="./My3x3.png" alt="My3x3 official logo" width="160">
 
 # My3x3
 
@@ -8,10 +8,13 @@
 
 **Play. Practice. Solve. Anytime, anywhere.**
 
-<img src="./cube-preview.gif" alt="Spinning My3x3 cube" width="600">
+<img src="./cube-preview.gif" alt="Spinning My3x3 cube preview" width="600">
+
+My3x3 is an interactive 3D cube simulator designed for
+casual cubers, beginners, and speedcubers.
 
 Created by **XcDevelopment**  
-Developed by **Crix**, known online as **XcRawr**
+Developed by **Crix (XcRawr)**
 
 [Play Online](https://my3x3.pages.dev) ·
 [Download Android APK](https://github.com/XcRawrrr/My3x3/releases/latest)
@@ -27,18 +30,20 @@ Developed by **Crix**, known online as **XcRawr**
 
 ---
 
-## About
+## About My3x3
 
-My3x3 is an interactive 3D cube simulator for casual players and speedcubers. Practice layer turns, generate random scrambles, time your solves, and replay your moves in your browser or on Android.
+My3x3 is a personal 3D cube simulator built to bring the
+speedcubing experience to your browser and Android device.
 
-Whether you're learning your first moves or improving your solve times, My3x3 puts a virtual cube in your pocket wherever you go.
+Whether you're learning your first cube moves, practicing
+algorithms, improving your solve times, or simply enjoying
+a virtual cube, My3x3 is designed to make cubing accessible
+wherever you go.
 
-- Interactive 3D cube
-- Speedcubing practice tools
-- Multi-touch controls
-- Voice-assisted timing
-- Customizable graphics
-- Ad-free experience
+The project focuses on realistic visuals, responsive touch
+controls, smooth animations, and a clean interface.
+
+No physical cube is required. My3x3 is completely ad-free.
 
 ---
 
@@ -51,11 +56,13 @@ Whether you're learning your first moves or improving your solve times, My3x3 pu
 
   - Fully interactive 3×3 cube
   - Realistic 3D rendering
-  - Touch and drag controls
+  - Glossy cube surface
   - Smooth layer-turning animations
+  - Touch and drag controls
   - Multi-touch layer turns
   - Camera rotation
   - Undo and redo moves
+  - Speedcubing-friendly interaction
 
 </details>
 
@@ -76,15 +83,15 @@ Whether you're learning your first moves or improving your solve times, My3x3 pu
 </details>
 
 <details>
-  <summary><b>Voice Features</b></summary>
+  <summary><b>Voice and Learning Features</b></summary>
 
   <br>
 
   - Spoken timer announcements
-  - Voice Turns for move notation
   - Voice-assisted inspection
-  - Timer voice mode
+  - Voice Turns for move notation
   - Learn the Faces tutorial
+  - Voice settings for hands-free timing
 
 </details>
 
@@ -93,15 +100,15 @@ Whether you're learning your first moves or improving your solve times, My3x3 pu
 
   <br>
 
-  - Premium dark visual theme
+  - Dark visual theme
   - Dynamic lighting and shadows
-  - Glossy cube surface
+  - Glossy cube materials
   - Live FPS counter
   - Low Quality Mode
   - Graphics quality settings
 
-  Performance may vary depending on your device, browser,
-  Android System WebView version, and graphics capabilities.
+  Performance depends on your device, browser,
+  graphics capabilities, and Android System WebView version.
 
 </details>
 
@@ -109,38 +116,27 @@ Whether you're learning your first moves or improving your solve times, My3x3 pu
 
 ## Gameplay Previews
 
-<details>
-  <summary><b>Cube Turns</b></summary>
+<div align="center">
 
-  <br>
+### Cube Turns
 
-  <img src="./cube-turns.gif" alt="Turning layers of the My3x3 cube" width="600">
+<img src="./cube-turns.gif" alt="My3x3 interactive cube turns" width="600">
 
-  Explore interactive layer turns and multi-touch cube controls.
+Practice layer turns and interact with the 3D cube.
 
-</details>
+### Cube Scramble
 
-<details>
-  <summary><b>Cube Scramble</b></summary>
+<img src="./cube-scramble.gif" alt="My3x3 random cube scramble" width="600">
 
-  <br>
+Generate a random scramble for your next solve.
 
-  <img src="./cube-scramble.gif" alt="Generating a random cube scramble" width="600">
+### Cube Timer
 
-  Generate a random scramble to prepare for your next solve.
+<img src="./cube-timer.gif" alt="My3x3 speedcubing timer" width="600">
 
-</details>
+Practice timed solves using the built-in timer.
 
-<details>
-  <summary><b>Cube Timer</b></summary>
-
-  <br>
-
-  <img src="./cube-timer.gif" alt="Using the My3x3 solve timer" width="600">
-
-  Practice timed solves using the built-in speedcubing timer.
-
-</details>
+</div>
 
 ---
 
@@ -151,12 +147,20 @@ Whether you're learning your first moves or improving your solve times, My3x3 pu
 
   <br>
 
-  - Drag across a cube face to turn a layer.
-  - Drag to rotate the view.
-  - Use two fingers for multi-touch turns.
-  - Use the top controls to scramble, solve, undo, or redo.
-  - Use both timer pads to prepare for a timed solve.
-  - Open Settings to adjust graphics and voice options.
+  | Action | Control |
+  |---|---|
+  | Turn a layer | Drag across a cube face |
+  | Rotate the view | Drag to rotate the camera |
+  | Multi-touch turns | Use two fingers |
+  | Scramble | Tap the scramble button |
+  | Auto solve | Tap the solver button |
+  | Undo | Tap the undo button |
+  | Redo | Tap the redo button |
+  | Timed solve | Use the two timer pads |
+  | Customize | Open Settings |
+
+  Practice at your own pace to become familiar with
+  the touch controls and cube notation.
 
 </details>
 
@@ -164,7 +168,7 @@ Whether you're learning your first moves or improving your solve times, My3x3 pu
 
 ## Android Installation
 
-Requires **Android 8.0 (Oreo) or newer**.
+**Minimum requirement: Android 8.0 (Oreo).**
 
 <details>
   <summary><b>Install the APK</b></summary>
@@ -172,10 +176,12 @@ Requires **Android 8.0 (Oreo) or newer**.
   <br>
 
   1. Open the [latest release](https://github.com/XcRawrrr/My3x3/releases/latest).
-  2. Download the APK from the Assets section.
-  3. Open the downloaded APK.
-  4. If prompted, allow your browser or file manager to install apps from that source.
-  5. Install and launch My3x3.
+  2. Expand the Assets section.
+  3. Download the My3x3 APK.
+  4. Open the downloaded APK.
+  5. If prompted, allow your browser or file manager
+     to install apps from that source.
+  6. Install and launch My3x3.
 
   Only download the APK from the official repository.
 
@@ -186,10 +192,16 @@ Requires **Android 8.0 (Oreo) or newer**.
 
   <br>
 
-  Download the latest APK from Releases and open it to install the update.
+  1. Visit the latest release.
+  2. Download the newest APK.
+  3. Open the APK and follow the installation prompts.
 
-  An update normally requires the same application ID and signing key
-  as the installed version, and a higher version code.
+  An APK can normally update an existing installation
+  when it uses the same application ID and signing key
+  and has a higher version code.
+
+  Keep Android System WebView updated for the best
+  compatibility and performance.
 
 </details>
 
@@ -197,13 +209,28 @@ Requires **Android 8.0 (Oreo) or newer**.
 
 ## Updates
 
-My3x3 receives ongoing updates on both the **web and Android**.
+My3x3 is an actively evolving project that receives
+ongoing updates for both the **web and Android versions**.
 
-New features, bug fixes, visual improvements, and performance optimizations
-are deployed to the website and included in new APK releases.
+Updates may include:
 
-The website and APK may update at different times. To get the latest
-Android version, install the newest APK from Releases.
+- New gameplay features
+- Improved touch and multi-touch controls
+- Visual and lighting improvements
+- Performance optimizations
+- Timer and replay improvements
+- Voice feature improvements
+- Bug fixes
+- Interface refinements
+
+The web version receives updates through Cloudflare Pages
+when new builds are deployed.
+
+The Android version receives updates through new APK
+releases published on GitHub.
+
+Both versions are maintained as the project evolves,
+although their update schedules may differ.
 
 ---
 
@@ -218,13 +245,16 @@ Android version, install the newest APK from Releases.
   |---|---|
   | Project | My3x3 |
   | Development group | XcDevelopment |
-  | Developer | Crix (XcRawr online) |
+  | Developer | Crix |
+  | Online developer name | XcRawr |
   | Created | December 13, 2026 |
   | Platforms | Web and Android |
   | Technologies | HTML, CSS, JavaScript |
   | Web hosting | Cloudflare Pages |
-  | Android app | WebView-based |
-  | APK packaging | [WebToApk by Shiaho](https://github.com/shiaho777/web-to-app/tree/main) |
+  | Android support | Android 8.0+ |
+  | Android application | WebView-based |
+  | APK packaging | WebToApk by Shiaho |
+  | Monetization | Ad-free |
 
 </details>
 
@@ -233,16 +263,38 @@ Android version, install the newest APK from Releases.
 
   <br>
 
-  The Android edition is a WebView-based application packaged
-  using WebToApk by Shiaho.
+  The Android edition of My3x3 is a WebView-based
+  application packaged using WebToApk by Shiaho.
 
-  The app brings the web-based cube experience to Android
-  devices and can be launched from the home screen.
+  It brings the web-based cube experience to Android
+  devices and allows players to launch My3x3 from
+  their home screen.
 
-  Performance may vary depending on the device and
-  Android System WebView version.
+  Performance may vary depending on the device,
+  graphics capabilities, and Android System WebView version.
 
-  [WebToApk GitHub Repository](https://github.com/shiaho777/web-to-app/tree/main)
+  Packaging tool:
+  [WebToApk by Shiaho](https://github.com/shiaho777/web-to-app/tree/main)
+
+</details>
+
+<details>
+  <summary><b>Repository Structure</b></summary>
+
+  <br>
+
+  ```text
+  My3x3/
+  ├── README.md
+  ├── My3x3.png
+  ├── cube-preview.gif
+  ├── cube-turns.gif
+  ├── cube-scramble.gif
+  └── cube-timer.gif
+  ```
+
+  The files above are used for the README branding
+  and gameplay previews.
 
 </details>
 
@@ -250,8 +302,10 @@ Android version, install the newest APK from Releases.
 
 ## Bugs and Suggestions
 
-[Report a Bug](https://github.com/XcRawrrr/My3x3/issues/new) ·
-[Suggest a Feature](https://github.com/XcRawrrr/My3x3/issues)
+Found a bug or have an idea for a new feature?
+
+- [Report a Bug](https://github.com/XcRawrrr/My3x3/issues/new)
+- [Suggest a Feature](https://github.com/XcRawrrr/My3x3/issues)
 
 <details>
   <summary><b>What to Include in a Bug Report</b></summary>
@@ -262,6 +316,8 @@ Android version, install the newest APK from Releases.
   - Android or browser version
   - My3x3 version
   - Steps to reproduce the problem
+  - Expected behavior
+  - Actual behavior
   - Screenshots or screen recordings, if available
 
 </details>
@@ -270,38 +326,41 @@ Android version, install the newest APK from Releases.
 
 ## Source Code and Attribution
 
-The source code is available in this repository.
+My3x3 is an independent project with publicly available
+source code.
 
-Please preserve the original copyright notices and credit
-Crix (XcRawr) and XcDevelopment when sharing or modifying
-the project, subject to the repository's license terms.
+You are welcome to explore the implementation and
+contribute improvements.
 
-My3x3 is an independent project and is not affiliated with
-or endorsed by a commercial cube manufacturer.
+Please preserve the original copyright notices and
+credit Crix (XcRawr) and XcDevelopment when sharing
+or modifying the project, subject to the repository's
+license terms.
+
+My3x3 is not affiliated with or endorsed by a commercial
+cube manufacturer.
 
 ---
 
 ## Credits
 
-<details>
-  <summary><b>Development and Acknowledgments</b></summary>
+**Crix (XcRawr)**  
+Creator and developer of My3x3.
 
-  <br>
+**XcDevelopment**  
+Development group behind the project.
 
-  **XcDevelopment**
+**Shiaho**  
+Creator of the Android packaging tool used for the
+WebView-based application.
 
-  Created and developed by **Crix**, known online as **XcRawr**.
-
-  Android packaging uses
-  [WebToApk by Shiaho](https://github.com/shiaho777/web-to-app/tree/main).
-
-</details>
+[WebToApk — Shiaho's GitHub Repository](https://github.com/shiaho777/web-to-app/tree/main)
 
 ---
 
 ## Support the Project
 
-If you enjoy My3x3, you can support the project by:
+If you enjoy My3x3, you can support its development by:
 
 - Starring the repository
 - Sharing My3x3 with friends
