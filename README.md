@@ -7,7 +7,7 @@ Your Personal 3x3 Cube
   Your personal 3×3 cube. Anytime. Anywhere.
 </p><p align="center">
   <a href="https://my3x3.pages.dev">Launch My3x3</a>
-</p>---
+</p>
 
 About My3x3
 
