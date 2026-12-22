@@ -1,8 +1,12 @@
 <div align="center">
 
+<img src="./logo.png" alt="My3x3 Logo" width="160">
+
 # My3x3
 
 ### Your personal 3×3 cube, always in your pocket.
+
+**Anytime. Anywhere. Play. Practice. Solve.**
 
 A modern, interactive 3D cube simulator built for casual players,
 speedcubers, and anyone who wants to practice anywhere.
@@ -13,8 +17,17 @@ speedcubers, and anyone who wants to practice anywhere.
 [![Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/XcRawrrr/My3x3/releases/latest/download/My3x3.apk)
 
 [![GitHub Release](https://img.shields.io/github/v/release/XcRawrrr/My3x3?style=flat-square&label=Latest%20Release)](https://github.com/XcRawrrr/My3x3/releases/latest)
+[![GitHub Downloads](https://img.shields.io/github/downloads/XcRawrrr/My3x3/total?style=flat-square&label=Downloads)](https://github.com/XcRawrrr/My3x3/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/XcRawrrr/My3x3?style=flat-square)](https://github.com/XcRawrrr/My3x3/stargazers)
 [![GitHub Issues](https://img.shields.io/github/issues/XcRawrrr/My3x3?style=flat-square)](https://github.com/XcRawrrr/My3x3/issues)
+
+---
+
+## Gameplay Preview
+
+<img src="./cube-turns.gif" alt="My3x3 animated cube turns gameplay" width="600">
+
+*Experience interactive 3D cube turns with smooth animations.*
 
 </div>
 
@@ -33,6 +46,11 @@ The project focuses on responsive controls, realistic visuals,
 smooth animations, and a clean, premium interface.
 
 No physical cube is required.
+
+- Play directly in your browser.
+- Install the Android application.
+- Practice at your own pace.
+- Enjoy an ad-free cube experience.
 
 ## Play and Download
 
@@ -100,7 +118,7 @@ Only download APK files from the official repository.
 
 Play My3x3 without installing an application:
 
-**https://my3x3.pages.dev**
+**[Launch My3x3 Online](https://my3x3.pages.dev)**
 
 The website is hosted on Cloudflare Pages and can receive
 updates independently of the Android APK.
@@ -145,6 +163,8 @@ Website and Android versions may be released at different times.
 - **Website:** https://my3x3.pages.dev
 - **Repository:** https://github.com/XcRawrrr/My3x3
 - **Platform:** Web and Android
+- **Hosting:** Cloudflare Pages
+- **Technology:** HTML, CSS, JavaScript
 
 ## Reporting Bugs
 
@@ -179,8 +199,21 @@ Created and developed by **XcRawr**.
 My3x3 is an independent project created for the virtual
 cube and speedcubing community.
 
+XcCommunity is a development community established in 2024.
+
 The project is not affiliated with or endorsed by any
 commercial cube manufacturer.
+
+## Open Source and Attribution
+
+My3x3 is an open-source project.
+
+You are welcome to explore the source code, learn from its
+implementation, and contribute.
+
+Please preserve the original copyright notices and give
+proper attribution to XcRawr and XcCommunity when
+redistributing or modifying the project.
 
 ## Support the Project
 
@@ -197,6 +230,8 @@ Every contribution helps improve the project.
 ---
 
 <div align="center">
+
+<img src="./logo.png" alt="My3x3 Logo" width="80">
 
 ### My3x3
 
