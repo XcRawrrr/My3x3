@@ -122,9 +122,8 @@ Please preserve the original copyright notices and give proper attribution when 
 Official Links
 
 - Website: https://my3x3.pages.dev
-- GitHub: [Add your repository link here]
+- GitHub:https://github.com/XcRawrrr/My3x3/blob/main/README.md
 
----
 
 <p align="center">
   My3x3 — Your own personal cube, whenever you go, wherever you are.
