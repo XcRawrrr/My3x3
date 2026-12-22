@@ -67,8 +67,6 @@ Mobile-Friendly Design!
 
 Gameplay Previews
 
-Add your animated GIF previews here:
-
 <p align="center">
   <img src="cube-turns.gif" width="250" alt="Cube turning preview">
   <img src="cube-scramble.gif" width="250" alt="Cube scrambling preview">
