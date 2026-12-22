@@ -11,7 +11,8 @@
 A modern, interactive 3D cube simulator for casual players,
 speedcubers, and anyone who wants to practice wherever they go.
 
-Created by **XcDevelopment** · Developed by **XcRawr**
+Created by **XcDevelopment**  
+Developed by **Crix (XcRawr)**
 
 [![Play Online](https://img.shields.io/badge/Play%20Online-My3x3-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my3x3.pages.dev)
 [![Download APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/XcRawrrr/My3x3/releases/latest/download/My3x3.apk)
@@ -23,6 +24,14 @@ Created by **XcDevelopment** · Developed by **XcRawr**
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Ad Free](https://img.shields.io/badge/Ads-None-brightgreen?style=flat-square)
 
+---
+
+## Gameplay Preview
+
+<img src="./cube-turns.gif" alt="My3x3 cube turning gameplay" width="600">
+
+*Explore the interactive 3D cube and practice layer turns.*
+
 </div>
 
 ---
@@ -30,9 +39,10 @@ Created by **XcDevelopment** · Developed by **XcRawr**
 ## Table of Contents
 
 - [About My3x3](#about-my3x3)
-- [Screenshots](#screenshots)
 - [Play and Download](#play-and-download)
 - [Features](#features)
+- [Gameplay Previews](#gameplay-previews)
+- [Screenshots](#screenshots)
 - [Controls](#controls)
 - [Android Requirements](#android-requirements)
 - [Android Installation](#android-installation)
@@ -90,10 +100,134 @@ No physical cube is required.
 
 ---
 
+## Play and Download
+
+| Platform | Access | Description |
+|---|---|---|
+| Web | [Play Online](https://my3x3.pages.dev) | Play directly in your browser |
+| Android | [Download APK](https://github.com/XcRawrrr/My3x3/releases/latest/download/My3x3.apk) | Install on Android 8.0 or newer |
+| Releases | [View Releases](https://github.com/XcRawrrr/My3x3/releases) | Browse current and previous versions |
+| Source Code | [GitHub Repository](https://github.com/XcRawrrr/My3x3) | Explore the project |
+
+---
+
+## Features
+
+<details>
+  <summary><b>Interactive 3D Cube</b></summary>
+
+  <br>
+
+  - Fully interactive 3×3 cube
+  - Realistic 3D cube rendering
+  - Touch and drag controls
+  - Smooth layer-turning animations
+  - Multi-touch interaction
+  - Camera rotation
+  - Speedcubing-friendly controls
+  - Undo and redo moves
+
+</details>
+
+<details>
+  <summary><b>Speedcubing Tools</b></summary>
+
+  <br>
+
+  - Random cube scrambles
+  - Automatic cube solver
+  - Solve timer
+  - Two-hand timer controls
+  - Solve replay
+  - Move tracking
+  - Cube notation support
+
+</details>
+
+<details>
+  <summary><b>Voice Features</b></summary>
+
+  <br>
+
+  - Spoken timer announcements
+  - Voice turn notation
+  - Hands-free timing assistance
+  - Voice settings for a more accessible experience
+
+</details>
+
+<details>
+  <summary><b>Graphics and Performance</b></summary>
+
+  <br>
+
+  - Premium dark visual theme
+  - Dynamic lighting and shadows
+  - Glossy cube surface
+  - Live FPS counter
+  - Low Quality Mode
+  - Graphics quality settings
+
+  Performance may vary depending on your device, browser,
+  Android System WebView version, and graphics capabilities.
+
+</details>
+
+---
+
+## Gameplay Previews
+
+<details open>
+  <summary><b>Cube Turns</b></summary>
+
+  <br>
+
+  <div align="center">
+
+  <img src="./cube-turns.gif" alt="Animated preview of My3x3 cube turns" width="600">
+
+  *See the interactive cube in action as its layers turn.*
+
+  </div>
+
+</details>
+
+<details>
+  <summary><b>Cube Scramble</b></summary>
+
+  <br>
+
+  <div align="center">
+
+  <img src="./cube-scramble.gif" alt="Animated preview of the My3x3 scramble feature" width="600">
+
+  *Generate a random scramble to prepare for your next solve.*
+
+  </div>
+
+</details>
+
+<details>
+  <summary><b>Cube Timer</b></summary>
+
+  <br>
+
+  <div align="center">
+
+  <img src="./cube-timer.gif" alt="Animated preview of the My3x3 solve timer" width="600">
+
+  *Practice timed solves using the built-in timer and two-hand controls.*
+
+  </div>
+
+</details>
+
+---
+
 ## Screenshots
 
 <details>
-  <summary><b>📸 Open My3x3 screenshot gallery</b></summary>
+  <summary><b>Open My3x3 screenshot gallery</b></summary>
 
   <br>
 
@@ -117,85 +251,10 @@ No physical cube is required.
 
 ---
 
-## Play and Download
-
-| Platform | Access | Description |
-|---|---|---|
-| Web | [Play Online](https://my3x3.pages.dev) | Play directly in your browser |
-| Android | [Download APK](https://github.com/XcRawrrr/My3x3/releases/latest/download/My3x3.apk) | Install on Android 8.0 or newer |
-| Releases | [View Releases](https://github.com/XcRawrrr/My3x3/releases) | Browse current and previous versions |
-| Source Code | [GitHub Repository](https://github.com/XcRawrrr/My3x3) | Explore the project |
-
----
-
-## Features
-
-<details>
-  <summary><b>🧊 Interactive 3D Cube</b></summary>
-
-  <br>
-
-  - Fully interactive 3×3 cube
-  - Realistic 3D cube rendering
-  - Touch and drag controls
-  - Smooth layer-turning animations
-  - Multi-touch interaction
-  - Camera rotation
-  - Speedcubing-friendly controls
-  - Undo and redo moves
-
-</details>
-
-<details>
-  <summary><b>⏱️ Speedcubing Tools</b></summary>
-
-  <br>
-
-  - Random cube scrambles
-  - Automatic cube solver
-  - Solve timer
-  - Two-hand timer controls
-  - Solve replay
-  - Move tracking
-  - Cube notation support
-
-</details>
-
-<details>
-  <summary><b>🔊 Voice Features</b></summary>
-
-  <br>
-
-  - Spoken timer announcements
-  - Voice turn notation
-  - Hands-free timing assistance
-  - Voice settings for a more accessible experience
-
-</details>
-
-<details>
-  <summary><b>🎨 Graphics and Performance</b></summary>
-
-  <br>
-
-  - Premium dark visual theme
-  - Dynamic lighting and shadows
-  - Glossy cube surface
-  - Live FPS counter
-  - Low Quality Mode
-  - Graphics quality settings
-
-  Performance may vary depending on your device, browser,
-  Android System WebView version, and graphics capabilities.
-
-</details>
-
----
-
 ## Controls
 
 <details>
-  <summary><b>🎮 How to play</b></summary>
+  <summary><b>How to play</b></summary>
 
   <br>
 
@@ -235,12 +294,10 @@ For the best experience, keep Android System WebView updated
 and use a device with sufficient graphics performance for
 interactive 3D rendering.
 
----
-
 ## Android Installation
 
 <details>
-  <summary><b>📲 How to download and install the APK</b></summary>
+  <summary><b>How to download and install the APK</b></summary>
 
   <br>
 
@@ -256,7 +313,7 @@ interactive 3D rendering.
 </details>
 
 <details>
-  <summary><b>🔄 How to update the Android app</b></summary>
+  <summary><b>How to update the Android app</b></summary>
 
   <br>
 
@@ -285,7 +342,7 @@ The app brings the web-based cube experience into an Android
 application, so players can launch My3x3 from their home screen.
 
 <details>
-  <summary><b>⚙️ How the Android application works</b></summary>
+  <summary><b>How the Android application works</b></summary>
 
   <br>
 
@@ -302,6 +359,14 @@ application, so players can launch My3x3 from their home screen.
 
 </details>
 
+### WebToApk
+
+WebToApk is the tool used to package the web-based experience
+as an Android application.
+
+- [WebToApk — Shiaho's GitHub repository](https://github.com/shiaho777/web-to-app/tree/main)
+- [Visit Shiaho on GitHub](https://github.com/shiaho777)
+
 ---
 
 ## Website
@@ -317,14 +382,12 @@ The web version is available through a compatible browser.
 Performance and feature availability may vary by browser
 and device.
 
----
-
 ## Updates
 
 My3x3 is an actively evolving project.
 
 <details>
-  <summary><b>🚀 What updates may include</b></summary>
+  <summary><b>What updates may include</b></summary>
 
   <br>
 
@@ -339,7 +402,7 @@ My3x3 is an actively evolving project.
 </details>
 
 <details>
-  <summary><b>🌐 Website updates</b></summary>
+  <summary><b>Website updates</b></summary>
 
   <br>
 
@@ -349,7 +412,7 @@ My3x3 is an actively evolving project.
 </details>
 
 <details>
-  <summary><b>📦 Android updates</b></summary>
+  <summary><b>Android updates</b></summary>
 
   <br>
 
@@ -373,7 +436,7 @@ My3x3 is an actively evolving project.
 ## Project Information
 
 <details>
-  <summary><b>📋 View project details</b></summary>
+  <summary><b>View project details</b></summary>
 
   <br>
 
@@ -381,21 +444,22 @@ My3x3 is an actively evolving project.
   |---|---|
   | Project | My3x3 |
   | Development group | XcDevelopment |
-  | Developer | XcRawr |
+  | Developer | Crix |
+  | Online developer name | XcRawr |
   | Created | December 13, 2026 |
   | Website | [my3x3.pages.dev](https://my3x3.pages.dev) |
   | Repository | [XcRawrrr/My3x3](https://github.com/XcRawrrr/My3x3) |
   | Platform | Web and Android |
   | Android support | Android 8.0+ |
   | Android application | WebView-based |
-  | APK packaging | WebToApk by Shiaho |
+  | APK packaging | [WebToApk by Shiaho](https://github.com/shiaho777/web-to-app/tree/main) |
   | Hosting | Cloudflare Pages |
   | Technology | HTML, CSS, JavaScript |
 
 </details>
 
 <details>
-  <summary><b>📁 Project structure</b></summary>
+  <summary><b>Project structure</b></summary>
 
   <br>
 
@@ -403,6 +467,9 @@ My3x3 is an actively evolving project.
   My3x3/
   ├── README.md
   ├── My3x3.png
+  ├── cube-turns.gif
+  ├── cube-scramble.gif
+  ├── cube-timer.gif
   └── screenshots/
       ├── main-screen.png
       ├── settings.png
@@ -423,7 +490,7 @@ Found a problem with the cube?
 Please open an issue on the official GitHub repository.
 
 <details>
-  <summary><b>🐛 What to include in a bug report</b></summary>
+  <summary><b>What to include in a bug report</b></summary>
 
   <br>
 
@@ -452,7 +519,7 @@ Share your suggestions through the issue tracker.
 ## Open Source and Attribution
 
 <details>
-  <summary><b>📜 Source code and attribution</b></summary>
+  <summary><b>Source code and attribution</b></summary>
 
   <br>
 
@@ -462,7 +529,7 @@ Share your suggestions through the issue tracker.
   implementation.
 
   Please preserve the original copyright notices and give
-  proper attribution to XcRawr and XcDevelopment when
+  proper attribution to Crix (XcRawr) and XcDevelopment when
   redistributing or modifying the project, subject to the
   repository's license terms.
 
@@ -476,13 +543,13 @@ Share your suggestions through the issue tracker.
 ## Credits
 
 <details>
-  <summary><b>👨‍💻 Development and acknowledgments</b></summary>
+  <summary><b>Development and acknowledgments</b></summary>
 
   <br>
 
   **XcDevelopment**
 
-  Created and developed by **XcRawr**.
+  Created and developed by **Crix**, also known online as **XcRawr**.
 
   My3x3 is an independent project created for the virtual
   cube and speedcubing community.
@@ -490,7 +557,8 @@ Share your suggestions through the issue tracker.
   The project is not affiliated with or endorsed by any
   commercial cube manufacturer.
 
-  Android packaging was made using **WebToApk by Shiaho**.
+  Android packaging was made using
+  [WebToApk by Shiaho](https://github.com/shiaho777/web-to-app/tree/main).
 
 </details>
 
@@ -508,7 +576,7 @@ If you enjoy My3x3:
 
 Every contribution helps improve the project.
 
-[⭐ Star My3x3](https://github.com/XcRawrrr/My3x3/stargazers)
+[Star My3x3](https://github.com/XcRawrrr/My3x3/stargazers)
 
 ---
 
@@ -525,6 +593,7 @@ Every contribution helps improve the project.
 [Releases](https://github.com/XcRawrrr/My3x3/releases) ·
 [Report a Bug](https://github.com/XcRawrrr/My3x3/issues)
 
-Made with ❤️ by **XcDevelopment**
+Made by **Crix (XcRawr)**  
+**XcDevelopment**
 
 </div>
