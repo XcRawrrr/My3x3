@@ -11,7 +11,7 @@ Your Personal 3x3 Cube
 
 About My3x3
 
-My3x3 is a personal, interactive 3D Rubik's-style cube simulator designed to bring the experience of solving a 3×3 cube directly to your pocket.
+My3x3 is a personal, interactive speedcube simulator designed to bring the experience of solving a 3×3 cube directly to your pocket.
 
 Built with a focus on visual quality, smooth interactions, accessibility, and speedcubing, My3x3 lets you explore, rotate, scramble, and solve a virtual cube wherever you are.
 
@@ -23,8 +23,8 @@ Features
 
 3D Cube Experience
 
-- Detailed, realistic 3D cube rendering.
-- Glossy surfaces, lighting, and shadows.
+- Detailed,3D cube rendering.
+- shiny surface,lighting, and shadows.
 - Interactive cube rotation.
 - Smooth layer-turn animations.
 - Adjustable graphics quality.
@@ -63,13 +63,7 @@ Customization
 - Custom interaction preferences.
 - Additional settings for the cube experience.
 
-Mobile-Friendly Design
-
-- Designed for touchscreens.
-- Responsive interface.
-- Compact controls.
-- Optimized cube viewing area.
-- Web-based access without installing a traditional application.
+Mobile-Friendly Design! 
 
 Gameplay Previews
 
@@ -96,7 +90,7 @@ It is hosted through Cloudflare Pages.
 
 Project Information
 
-- Project: My3x3 — Pocket Cube
+- Project: My3x3 — Your Personal Cube
 - Developer: XcRawr
 - Community: XcCommunity
 - Creation Date: December 13, 2026
