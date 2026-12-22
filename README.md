@@ -1,10 +1,10 @@
 # My3x3
-My3x3 — Pocket Cube
+Your Personal 3x3 Cube
 
 <p align="center">
   <img src="my3x3-preview.gif" width="350" alt="My3x3 animated gameplay preview">
 </p><p align="center">
-  **Your personal 3×3 cube. Anytime. Anywhere.**
+  Your personal 3×3 cube. Anytime. Anywhere.
 </p><p align="center">
   <a href="https://my3x3.pages.dev">Launch My3x3</a>
 </p>---
@@ -127,7 +127,7 @@ Official Links
 ---
 
 <p align="center">
-  **My3x3 — Your own personal cube, whenever you go, wherever you are.**
+  My3x3 — Your own personal cube, whenever you go, wherever you are.
 </p><p align="center">
   Made with dedication by XcRawr · XcCommunity
 </p>
