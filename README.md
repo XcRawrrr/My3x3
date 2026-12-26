@@ -16,6 +16,9 @@ casual cubers, beginners, and speedcubers.
 Created by **XcDevelopment**  
 Developed by **Crix (XcRawr)**
 
+Update: Better settings visuals and redesigned, positioned the icons to the corner and more comfy design. 
+
+
 [Play Online](https://my3x3.pages.dev) ·
 [Download Android APK](https://github.com/XcRawrrr/My3x3/releases/latest)
 
