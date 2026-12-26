@@ -16,7 +16,7 @@ casual cubers, beginners, and speedcubers.
 Created by **XcDevelopment**  
 Developed by **Crix (XcRawr)**
 
-1.0.1 Update: Better settings visuals and redesigned, positioned the icons to the corner and more comfy design. 
+1.1 Update: Better settings visuals and redesigned, positioned the icons to the corner and more comfy design. 
 
 
 [Play Online](https://my3x3.pages.dev) ·
